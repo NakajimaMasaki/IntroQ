@@ -7,70 +7,14 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Remove="QSong\**" />
+    <EmbeddedResource Remove="QSong\**" />
+    <None Remove="QSong\**" />
+    <Page Remove="QSong\**" />
+  </ItemGroup>
+
+  <ItemGroup>
     <None Update="Data\掛け声.m4a">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </None>
-    <None Update="QSong\10_世界に一つだけの花_SMAP.mp3">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </None>
-    <None Update="QSong\10_世界に一つだけの花_SMAP.txt">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </None>
-    <None Update="QSong\1_ラブマシーン_モーニング娘.mp3">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </None>
-    <None Update="QSong\1_ラブマシーン_モーニング娘.txt">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </None>
-    <None Update="QSong\2_ワインレッドの心_安全地帯.mp3">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </None>
-    <None Update="QSong\2_ワインレッドの心_安全地帯.txt">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </None>
-    <None Update="QSong\3_恋_星野源.mp3">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </None>
-    <None Update="QSong\3_恋_星野源.txt">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </None>
-    <None Update="QSong\4_透明人間_ピンクレディー.mp3">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </None>
-    <None Update="QSong\4_透明人間_ピンクレディー.txt">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </None>
-    <None Update="QSong\5_赤いスィートピー_松田聖子.mp3">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </None>
-    <None Update="QSong\5_赤いスィートピー_松田聖子.txt">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </None>
-    <None Update="QSong\6_誓いの青年よ_学会歌.mp3">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </None>
-    <None Update="QSong\6_誓いの青年よ_学会歌.txt">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </None>
-    <None Update="QSong\7_恋するフォーチュンクッキー_AKB48.mp3">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </None>
-    <None Update="QSong\7_恋するフォーチュンクッキー_AKB48.txt">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </None>
-    <None Update="QSong\8_黒ネコのタンゴ_皆川おさむ.mp3">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </None>
-    <None Update="QSong\8_黒ネコのタンゴ_皆川おさむ.txt">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </None>
-    <None Update="QSong\9_威風堂々の歌_学会歌.mp3">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </None>
-    <None Update="QSong\9_威風堂々の歌_学会歌.txt">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </None>
-    <None Update="QSong\進行者のメモ.txt">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
   </ItemGroup>
